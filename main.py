@@ -10,7 +10,7 @@ from sklearn.metrics import mean_squared_error
 #  Cargar datos
 df = load_data()
 
-# Verificación (puedes quitarlo después)
+# Verificación 
 print(df.head())
 print(df.columns)
 
